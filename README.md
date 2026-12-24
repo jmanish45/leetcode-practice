@@ -293,6 +293,7 @@
 | [0049-group-anagrams](https://github.com/jmanish45/leetcode-practice/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/jmanish45/leetcode-practice/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/jmanish45/leetcode-practice/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/jmanish45/leetcode-practice/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/jmanish45/leetcode-practice/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/jmanish45/leetcode-practice/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/jmanish45/leetcode-practice/tree/master/0057-insert-interval) |
@@ -798,6 +799,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/jmanish45/leetcode-practice/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/jmanish45/leetcode-practice/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/jmanish45/leetcode-practice/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/jmanish45/leetcode-practice/tree/master/0074-search-a-2d-matrix) |
@@ -1001,6 +1003,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/jmanish45/leetcode-practice/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/jmanish45/leetcode-practice/tree/master/0067-add-binary) |
 | [0289-game-of-life](https://github.com/jmanish45/leetcode-practice/tree/master/0289-game-of-life) |
 | [0495-teemo-attacking](https://github.com/jmanish45/leetcode-practice/tree/master/0495-teemo-attacking) |
