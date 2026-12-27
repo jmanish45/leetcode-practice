@@ -80,6 +80,7 @@
 | [3713-longest-balanced-substring-i](https://github.com/jmanish45/leetcode-practice/tree/master/3713-longest-balanced-substring-i) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/jmanish45/leetcode-practice/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/jmanish45/leetcode-practice/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/jmanish45/leetcode-practice/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -752,6 +753,7 @@
 | [3871-count-commas-in-range-ii](https://github.com/jmanish45/leetcode-practice/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/jmanish45/leetcode-practice/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/jmanish45/leetcode-practice/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/jmanish45/leetcode-practice/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -1018,6 +1020,7 @@
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/jmanish45/leetcode-practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/jmanish45/leetcode-practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3612-process-string-with-special-operations-i](https://github.com/jmanish45/leetcode-practice/tree/master/3612-process-string-with-special-operations-i) |
+| [3894-traffic-signal-color](https://github.com/jmanish45/leetcode-practice/tree/master/3894-traffic-signal-color) |
 ## Monotonic Stack
 |  |
 | ------- |
