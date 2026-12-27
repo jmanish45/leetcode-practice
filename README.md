@@ -470,6 +470,7 @@
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/jmanish45/leetcode-practice/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/jmanish45/leetcode-practice/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/jmanish45/leetcode-practice/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
+| [3842-toggle-light-bulbs](https://github.com/jmanish45/leetcode-practice/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/jmanish45/leetcode-practice/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/jmanish45/leetcode-practice/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/jmanish45/leetcode-practice/tree/master/3903-smallest-stable-index-i) |
@@ -633,6 +634,7 @@
 | [3634-minimum-removals-to-balance-array](https://github.com/jmanish45/leetcode-practice/tree/master/3634-minimum-removals-to-balance-array) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/jmanish45/leetcode-practice/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/jmanish45/leetcode-practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/jmanish45/leetcode-practice/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -702,6 +704,7 @@
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/jmanish45/leetcode-practice/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/jmanish45/leetcode-practice/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/jmanish45/leetcode-practice/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
+| [3842-toggle-light-bulbs](https://github.com/jmanish45/leetcode-practice/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -1020,6 +1023,7 @@
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/jmanish45/leetcode-practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/jmanish45/leetcode-practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3612-process-string-with-special-operations-i](https://github.com/jmanish45/leetcode-practice/tree/master/3612-process-string-with-special-operations-i) |
+| [3842-toggle-light-bulbs](https://github.com/jmanish45/leetcode-practice/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/jmanish45/leetcode-practice/tree/master/3894-traffic-signal-color) |
 ## Monotonic Stack
 |  |
