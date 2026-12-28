@@ -721,6 +721,7 @@
 | [0224-basic-calculator](https://github.com/jmanish45/leetcode-practice/tree/master/0224-basic-calculator) |
 | [0263-ugly-number](https://github.com/jmanish45/leetcode-practice/tree/master/0263-ugly-number) |
 | [0279-perfect-squares](https://github.com/jmanish45/leetcode-practice/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/jmanish45/leetcode-practice/tree/master/0319-bulb-switcher) |
 | [0380-insert-delete-getrandom-o1](https://github.com/jmanish45/leetcode-practice/tree/master/0380-insert-delete-getrandom-o1) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/jmanish45/leetcode-practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0507-perfect-number](https://github.com/jmanish45/leetcode-practice/tree/master/0507-perfect-number) |
@@ -912,6 +913,7 @@
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/jmanish45/leetcode-practice/tree/master/0319-bulb-switcher) |
 | [2481-strictly-palindromic-number](https://github.com/jmanish45/leetcode-practice/tree/master/2481-strictly-palindromic-number) |
 ## Game Theory
 |  |
