@@ -1167,6 +1167,7 @@
 | ------- |
 | [0207-course-schedule](https://github.com/jmanish45/leetcode-practice/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/jmanish45/leetcode-practice/tree/master/0547-number-of-provinces) |
+| [1791-find-center-of-star-graph](https://github.com/jmanish45/leetcode-practice/tree/master/1791-find-center-of-star-graph) |
 | [2101-detonate-the-maximum-bombs](https://github.com/jmanish45/leetcode-practice/tree/master/2101-detonate-the-maximum-bombs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/jmanish45/leetcode-practice/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Quicksort
